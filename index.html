@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LED Brasília | Iluminação premium e projeto luminotécnico</title>
+<meta name="description" content="Luminárias premium, projeto luminotécnico e atendimento técnico em Brasília. Mais de 6.000 projetos em mais de 10 anos. Monte sua lista e receba o orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#0E0C10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="top" id="top">
+  <a href="#inicio" class="brand" aria-label="LED Brasília, voltar ao início">
+    <span class="brand-led">LED</span>
+    <span class="brand-city">BRASÍLIA</span>
+    <span class="brand-spectrum" aria-hidden="true"></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#temperatura">Temperatura</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#metodo">Como trabalhamos</a>
+    <a href="#loja">Loja</a>
+  </nav>
+  <button class="list-pill" type="button" data-open-list aria-label="Abrir sua lista de luminárias">
+    <span class="list-dot" aria-hidden="true"></span>
+    Sua lista <b data-list-count>0</b>
+  </button>
+  <button class="btn btn-light top-cta" type="button" data-open-form>Falar com um consultor</button>
+</header>
+
+<main>
+<!-- ================= HERO: a luz revela ================= -->
+<section class="hero" id="inicio" aria-label="Apresentação">
+  <div class="hero-stage" data-spot>
+    <figure class="panel p1"><img src="assets/projetos/img-2.jpg" alt="Sala de reunião com linhas de LED cruzando o teto preto" fetchpriority="high"></figure>
+    <figure class="panel p2"><img src="assets/projetos/img-13.jpg" alt="Escada com perfis de LED verticais iluminando parede de pedra"></figure>
+    <figure class="panel p3"><img src="assets/projetos/img-5.jpg" alt="Bar com pendentes e luz âmbar sobre balcão azul"></figure>
+    <div class="dark" aria-hidden="true"></div>
+    <div class="glow" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-copy">
+    <h1 class="hero-title">
+      <span class="ln">Todo ambiente</span>
+      <span class="ln">fica no escuro</span>
+      <span class="ln">até a luz certa chegar.</span>
+    </h1>
+    <p class="hero-sub">Luminárias premium e projeto luminotécnico em Brasília. Primeiro entendemos o espaço, depois indicamos a peça.</p>
+    <div class="hero-actions">
+      <a class="btn btn-light" href="#catalogo">Ver catálogo</a>
+      <button class="btn btn-ghost" type="button" data-open-form>Pedir um projeto</button>
+    </div>
+  </div>
+  <p class="hero-hint" aria-hidden="true"><span class="hint-desk">Mova o cursor para acender</span><span class="hint-mob">A luz percorre o ambiente</span></p>
+  <div class="hero-spectrum" aria-hidden="true"></div>
+</section>
+
+<!-- ================= FAIXA DE FATOS ================= -->
+<section class="facts" aria-label="A LED Brasília em poucas palavras">
+  <p>Mais de <strong>6.000 projetos luminotécnicos</strong> entregues em <strong>10 anos</strong> no Distrito Federal. Produtos certificados, consultoria técnica e <strong>cobertura de orçamento</strong>: traga a proposta de outra loja e nós cobrimos o valor.</p>
+</section>
+
+<!-- ================= SIMULADOR DE TEMPERATURA ================= -->
+<section class="kelvin" id="temperatura">
+  <div class="kelvin-text">
+    <h2>Escolha a temperatura antes da luminária.</h2>
+    <p>A mesma escada muda de clima entre 2700&nbsp;K e 6500&nbsp;K. Arraste e veja o que acontece com a pedra, a madeira e o seu humor.</p>
+
+    <div class="dial" role="group" aria-label="Simulador de temperatura de cor">
+      <div class="dial-read">
+        <span class="dial-k" data-k-out>3000 K</span>
+        <span class="dial-name" data-k-name>Branco quente</span>
+      </div>
+      <label class="sr-only" for="kRange">Temperatura de cor em Kelvin</label>
+      <input id="kRange" class="range range-k" type="range" min="2700" max="6500" step="100" value="3000">
+      <div class="range-scale" aria-hidden="true"><span>2700 K</span><span>4000 K</span><span>6500 K</span></div>
+
+      <label class="dim-label" for="dRange">Intensidade <span data-d-out>80%</span></label>
+      <input id="dRange" class="range range-d" type="range" min="20" max="100" step="1" value="80">
+
+      <p class="dial-tip" data-k-tip>Ideal para salas, quartos e restaurantes. Aquece madeira e pedra, convida a ficar.</p>
+    </div>
+  </div>
+  <figure class="kelvin-photo">
+    <img src="assets/projetos/img-13.jpg" alt="Escada residencial iluminada por perfis de LED" data-k-img>
+    <span class="k-tint" data-k-tint aria-hidden="true"></span>
+    <figcaption>Projeto residencial LED Brasília</figcaption>
+  </figure>
+</section>
+
+<!-- ================= CATÁLOGO / E-COMMERCE ================= -->
+<section class="catalog" id="catalogo">
+  <div class="catalog-head">
+    <h2>Catálogo</h2>
+    <p>Separe as peças que combinam com o seu projeto. A lista chega pronta ao consultor, que confirma disponibilidade, acabamento e o melhor preço.</p>
+  </div>
+
+  <div class="filters">
+    <div class="filter-row" role="group" aria-label="Filtrar por tipo de luminária" data-filter="tipo">
+      <button type="button" class="chip is-on" data-v="todos">Todas</button>
+      <button type="button" class="chip" data-v="pendente">Pendentes</button>
+      <button type="button" class="chip" data-v="arandela">Arandelas</button>
+      <button type="button" class="chip" data-v="trilho">Trilhos e spots</button>
+      <button type="button" class="chip" data-v="embutido">Embutidos e plafons</button>
+      <button type="button" class="chip" data-v="lustre">Lustres</button>
+    </div>
+    <div class="filter-row" role="group" aria-label="Filtrar por ambiente" data-filter="amb">
+      <span class="filter-cap">Para</span>
+      <button type="button" class="chip chip-soft is-on" data-v="todos">qualquer ambiente</button>
+      <button type="button" class="chip chip-soft" data-v="sala">sala</button>
+      <button type="button" class="chip chip-soft" data-v="quarto">quarto</button>
+      <button type="button" class="chip chip-soft" data-v="cozinha">cozinha</button>
+      <button type="button" class="chip chip-soft" data-v="banheiro">banheiro</button>
+      <button type="button" class="chip chip-soft" data-v="externa">área externa</button>
+      <button type="button" class="chip chip-soft" data-v="comercial">comércio e escritório</button>
+    </div>
+  </div>
+
+  <ul class="products" data-products aria-live="polite"></ul>
+  <p class="empty" data-empty hidden>Nenhuma peça nessa combinação. Tente outro ambiente ou fale com um consultor, que temos linhas completas fora do catálogo online.</p>
+</section>
+
+<!-- ================= PROJETOS (scroll horizontal) ================= -->
+<section class="works" id="projetos" data-works>
+  <div class="works-sticky">
+    <div class="works-intro">
+      <h2>Projetos que já acendemos</h2>
+      <p>Salas de reunião, lounges, bares, lavabos, recepções e casas. Cada um começou com uma conversa sobre como o espaço é usado.</p>
+      <div class="works-bar" aria-hidden="true"><span data-works-bar></span></div>
+    </div>
+    <div class="works-track" data-works-track>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-1.jpg" alt="Sala de reunião com linhas de LED em ângulo"><figcaption><b>Sala de reunião</b>Linhas de LED em ângulo, sem ofuscar a tela</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-3.jpg" alt="Lounge corporativo com perfil de LED no forro"><figcaption><b>Lounge corporativo</b>Perfil contínuo guiando a circulação</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-4.jpg" alt="Área de convivência com forros orgânicos e spots embutidos"><figcaption><b>Convivência</b>Embutidos nos forros orgânicos</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-6.jpg" alt="Bar com mesas altas e luz âmbar"><figcaption><b>Bar e copa</b>Luz âmbar para conversa longa</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-7.jpg" alt="Lavabo com espelhos retroiluminados"><figcaption><b>Lavabo</b>Espelhos com retroiluminação</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-10.jpg" alt="Recepção com ripado de madeira e spots"><figcaption><b>Recepção</b>Spots realçando o ripado</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-9.jpg" alt="Fachada de vidro revelando bar iluminado"><figcaption><b>Vitrine</b>O interior vira convite</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-12.jpg" alt="Hall com parede de pedra e embutidos"><figcaption><b>Hall residencial</b>Facho rasante na pedra</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-14.jpg" alt="Sala de TV com sanca iluminada e painel de mármore"><figcaption><b>Home theater</b>Sanca indireta e painel em destaque</figcaption></figure>
+      <figure class="work"><img loading="lazy" src="assets/projetos/img-11.jpg" alt="Escada com balizadores e perfil linear"><figcaption><b>Circulação</b>Balizadores para cada degrau</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MÉTODO (circuito) ================= -->
+<section class="method" id="metodo" data-method>
+  <h2>Não vendemos só luminárias.</h2>
+  <p class="method-lede">Vendemos o resultado no ambiente. Por isso o atendimento segue um circuito, e cada etapa só acende depois da anterior.</p>
+  <div class="circuit">
+    <svg class="wire" viewBox="0 0 4 1000" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="2" y1="0" x2="2" y2="1000" class="wire-off"/>
+      <line x1="2" y1="0" x2="2" y2="1000" class="wire-on" data-wire/>
+    </svg>
+    <ol class="steps">
+      <li class="step" data-step>
+        <span class="node" aria-hidden="true"></span>
+        <h3>Conversa sobre o uso</h3>
+        <p>Quem usa o espaço, em que horário, o que precisa ver e o que precisa sentir. Pode ser na loja, por vídeo ou no WhatsApp.</p>
+      </li>
+      <li class="step" data-step>
+        <span class="node" aria-hidden="true"></span>
+        <h3>Projeto luminotécnico</h3>
+        <p>Cálculo de iluminância, temperatura de cor e posição de cada ponto. Luz confortável, sem ofuscamento e sem sombra onde não deve.</p>
+      </li>
+      <li class="step" data-step>
+        <span class="node" aria-hidden="true"></span>
+        <h3>Curadoria de peças</h3>
+        <p>Indicamos linhas certificadas, de acabamento superior e eficientes. Você vê as opções lado a lado, com o mesmo efeito em faixas de preço diferentes.</p>
+      </li>
+      <li class="step" data-step>
+        <span class="node" aria-hidden="true"></span>
+        <h3>Entrega e acompanhamento</h3>
+        <p>Separamos o pedido por ambiente e acompanhamos a instalação com o seu eletricista ou com a obra.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= COBERTURA DE ORÇAMENTO ================= -->
+<section class="match" aria-labelledby="matchTitle">
+  <div class="match-inner">
+    <h2 id="matchTitle">Já tem um orçamento de outra loja? Traga.</h2>
+    <p>Comparamos item por item. Se for o mesmo produto, cobrimos o valor. Se houver uma peça melhor pelo mesmo preço, mostramos as duas.</p>
+    <button class="btn btn-light" type="button" data-open-form data-preset="cobrir">Enviar meu orçamento</button>
+  </div>
+</section>
+
+<!-- ================= PARA ESPECIFICADORES ================= -->
+<section class="pros" aria-labelledby="prosTitle">
+  <figure class="pros-photo"><img loading="lazy" src="assets/projetos/img-8.jpg" alt="Entrada de escritório com pendentes e porta de vidro"></figure>
+  <div class="pros-text">
+    <h2 id="prosTitle">Para arquitetos, designers e construtoras</h2>
+    <ul class="pros-list">
+      <li><b>Catálogo profissional</b> com fichas técnicas, fotometria e arquivos para o seu projeto.</li>
+      <li><b>Atendimento dedicado</b> para especificação, prazos de obra e entregas por etapa.</li>
+      <li><b>Amostras na loja</b> para apresentar acabamentos e temperaturas ao seu cliente.</li>
+    </ul>
+    <button class="btn btn-dark" type="button" data-open-form data-preset="profissional">Solicitar catálogo profissional</button>
+  </div>
+</section>
+
+<!-- ================= GUIA GRÁTIS ================= -->
+<section class="guide" aria-labelledby="guideTitle">
+  <h2 id="guideTitle">Cada negócio tem sua luz. Descubra qual é a do seu.</h2>
+  <p>Guia gratuito da LED Brasília com temperaturas, níveis de luz e erros comuns em lojas, escritórios, clínicas e restaurantes.</p>
+  <a class="btn btn-ghost" href="https://ledbrasilia.com.br/e-book/" target="_blank" rel="noopener">Baixar o guia grátis</a>
+</section>
+
+<!-- ================= LOJA ================= -->
+<section class="store" id="loja">
+  <div class="store-text">
+    <h2>Venha ver a luz acesa</h2>
+    <p>Na loja você compara temperaturas, acabamentos e efeitos com as peças ligadas.</p>
+    <address>
+      SIA Sul, Quadra 4C, Bloco E, Lote 45, Loja 65<br>
+      Guará, Brasília, DF
+    </address>
+    <p class="store-phone"><a href="tel:+556132644841">(61) 3264-4841</a></p>
+    <div class="store-actions">
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SIA+Sul+Quadra+4C+Bloco+E+Lote+45+Loja+65+Guar%C3%A1+Bras%C3%ADlia">Abrir rota no mapa</a>
+      <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.instagram.com/ledbrasilia/">Ver o Instagram</a>
+    </div>
+  </div>
+  <div class="store-map">
+    <iframe title="Mapa da loja LED Brasília no SIA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=SIA+Sul+Quadra+4C+Bloco+E+Lote+45+Bras%C3%ADlia+DF&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <a href="#inicio" class="brand brand-foot" aria-label="LED Brasília">
+    <span class="brand-led">LED</span>
+    <span class="brand-city">BRASÍLIA</span>
+    <span class="brand-spectrum" aria-hidden="true"></span>
+  </a>
+  <p>Todo seu projeto de iluminação em um único lugar.</p>
+  <p class="foot-small">LED Brasília, 2026. Proposta de e-commerce desenvolvida pela Concept Agência.</p>
+</footer>
+
+<!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+<button class="wa-float" type="button" data-open-form aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.6C28.7 8.6 23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+  <span>WhatsApp</span>
+</button>
+
+<!-- ================= LISTA (gaveta) ================= -->
+<aside class="drawer" data-drawer aria-hidden="true" aria-label="Sua lista de luminárias">
+  <div class="drawer-scrim" data-close-list></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">Sua lista</h2>
+      <button class="x" type="button" data-close-list aria-label="Fechar lista">×</button>
+    </div>
+    <ul class="drawer-items" data-drawer-items></ul>
+    <p class="drawer-empty" data-drawer-empty>Sua lista está vazia. Adicione peças do catálogo e envie tudo de uma vez para o consultor.</p>
+    <div class="drawer-foot">
+      <p>O consultor confirma preço, estoque e acabamento pelo WhatsApp.</p>
+      <button class="btn btn-light" type="button" data-open-form data-from-list>Pedir orçamento da lista</button>
+    </div>
+  </div>
+</aside>
+
+<!-- ================= FORMULÁRIO: Acenda seu projeto ================= -->
+<div class="lf" data-lf aria-hidden="true">
+  <div class="lf-scrim" data-close-form></div>
+  <div class="lf-box" role="dialog" aria-modal="true" aria-labelledby="lfTitle" data-lf-box>
+    <div class="lf-glow" data-lf-glow aria-hidden="true"></div>
+    <button class="x lf-x" type="button" data-close-form aria-label="Fechar formulário">×</button>
+
+    <div class="bulbs" aria-hidden="true">
+      <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+    </div>
+    <p class="lf-progress" data-lf-progress>Etapa 1 de 5</p>
+
+    <form class="lf-form" data-lf-form novalidate>
+      <!-- Etapa 1 -->
+      <fieldset class="lf-step is-on" data-s="1">
+        <legend id="lfTitle">Quem vai acender este projeto?</legend>
+        <div class="switches">
+          <label class="sw"><input type="radio" name="perfil" value="Cliente final"><span class="sw-ui"></span><span class="sw-t">Sou cliente final<small>Casa ou apartamento</small></span></label>
+          <label class="sw"><input type="radio" name="perfil" value="Arquiteto ou designer"><span class="sw-ui"></span><span class="sw-t">Sou arquiteto ou designer<small>Especifico para clientes</small></span></label>
+          <label class="sw"><input type="radio" name="perfil" value="Construtora"><span class="sw-ui"></span><span class="sw-t">Sou de construtora<small>Obra ou empreendimento</small></span></label>
+          <label class="sw"><input type="radio" name="perfil" value="Empresa ou comércio"><span class="sw-ui"></span><span class="sw-t">Tenho empresa ou comércio<small>Loja, escritório, clínica, restaurante</small></span></label>
+        </div>
+      </fieldset>
+
+      <!-- Etapa 2 -->
+      <fieldset class="lf-step" data-s="2">
+        <legend>Quais ambientes vamos iluminar?</legend>
+        <p class="lf-help">Marque quantos quiser. Cada um acende ao ser escolhido.</p>
+        <div class="rooms">
+          <label class="room"><input type="checkbox" name="amb" value="Sala"><span>Sala</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Quarto"><span>Quarto</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Cozinha"><span>Cozinha</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Banheiro"><span>Banheiro</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Área externa"><span>Área externa</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Escritório"><span>Escritório</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Comércio"><span>Comércio</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Indústria ou galpão"><span>Indústria</span></label>
+          <label class="room"><input type="checkbox" name="amb" value="Garagem"><span>Garagem</span></label>
+        </div>
+      </fieldset>
+
+      <!-- Etapa 3 -->
+      <fieldset class="lf-step" data-s="3">
+        <legend>Que clima de luz você imagina?</legend>
+        <p class="lf-help">Arraste. A caixa muda de cor junto com a sua escolha.</p>
+        <div class="lf-dial">
+          <span class="lf-k" data-lf-k>3000 K</span>
+          <span class="lf-kname" data-lf-kname>Aconchegante</span>
+          <label class="sr-only" for="lfK">Temperatura desejada</label>
+          <input id="lfK" class="range range-k" type="range" min="2700" max="6500" step="100" value="3000" name="kelvin">
+          <div class="range-scale" aria-hidden="true"><span>Aconchegante</span><span>Neutra</span><span>Clara</span></div>
+          <label class="sw sw-inline"><input type="checkbox" name="kelvin_ajuda" value="sim"><span class="sw-ui"></span><span class="sw-t">Ainda não sei, quero ajuda para escolher</span></label>
+        </div>
+      </fieldset>
+
+      <!-- Etapa 4 -->
+      <fieldset class="lf-step" data-s="4">
+        <legend>Em que momento está o projeto?</legend>
+        <div class="switches">
+          <label class="sw"><input type="radio" name="momento" value="Trocar lâmpadas ou luminárias"><span class="sw-ui"></span><span class="sw-t">Trocar lâmpadas ou luminárias<small>Quero a peça certa para o que já existe</small></span></label>
+          <label class="sw"><input type="radio" name="momento" value="Reforma"><span class="sw-ui"></span><span class="sw-t">Estou reformando<small>Um ou mais ambientes</small></span></label>
+          <label class="sw"><input type="radio" name="momento" value="Obra nova"><span class="sw-ui"></span><span class="sw-t">Obra nova<small>Ainda dá para definir os pontos</small></span></label>
+          <label class="sw"><input type="radio" name="momento" value="Cobrir orçamento de outra loja"><span class="sw-ui"></span><span class="sw-t">Quero cobrir um orçamento<small>Já tenho proposta de outra loja</small></span></label>
+        </div>
+      </fieldset>
+
+      <!-- Etapa 5 -->
+      <fieldset class="lf-step" data-s="5">
+        <legend>Para quem enviamos a proposta?</legend>
+        <div class="fields">
+          <label class="field"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" placeholder="Como podemos te chamar"></label>
+          <label class="field"><span>WhatsApp com DDD</span><input type="tel" name="fone" autocomplete="tel" inputmode="tel" placeholder="(61) 90000-0000"></label>
+          <label class="field"><span>Bairro ou cidade</span><input type="text" name="local" autocomplete="address-level2" placeholder="Ex.: Asa Sul, Águas Claras"></label>
+        </div>
+        <p class="lf-list-note" data-lf-list hidden></p>
+      </fieldset>
+
+      <p class="lf-error" data-lf-error role="alert"></p>
+
+      <div class="lf-nav">
+        <button class="btn btn-ghost" type="button" data-lf-back>Voltar</button>
+        <button class="btn btn-light" type="button" data-lf-next>Próximo</button>
+        <button class="btn btn-light" type="submit" data-lf-send hidden>Acender e enviar no WhatsApp</button>
+      </div>
+    </form>
+
+    <!-- Sucesso -->
+    <div class="lf-done" data-lf-done hidden>
+      <div class="check" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="29"/><path d="M19 33l9 9 17-19"/></svg>
+      </div>
+      <h2>Projeto aceso!</h2>
+      <p data-lf-done-msg>Abrimos a conversa no WhatsApp da LED Brasília com as suas respostas. Toque em enviar e um consultor responde em horário comercial.</p>
+      <div class="lf-done-actions">
+        <a class="btn btn-light" data-wa-again href="#" target="_blank" rel="noopener">Ir para o WhatsApp novamente</a>
+        <button class="btn btn-ghost" type="button" data-lf-redo>Refazer formulário</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
