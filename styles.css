@@ -455,6 +455,7 @@ body.is-locked{overflow:hidden}
    ========================================================= */
 @media (max-width:1100px){
   .menu{display:none}
+  .list-pill{margin-left:auto}
   .products{grid-template-columns:repeat(3,1fr)}
   .hero-copy{max-width:44vw}
   .p1{left:50vw;width:15vw}
