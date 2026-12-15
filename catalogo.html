@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo de luminárias | LED Brasília</title>
+<meta name="description" content="Pendentes, arandelas, trilhos magnéticos, embutidos e lustres com Pix com desconto, 10x sem juros e retirada na loja do SIA em Brasília.">
+<meta name="theme-color" content="#15121A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="catalogo" class="page-light">
+<div data-header></div>
+<main>
+  <section class="page-head">
+    <ol class="crumbs"><li><a href="index.html">Início</a></li><li data-crumb>Catálogo</li></ol>
+    <h1 data-cat-title>Catálogo de luminárias</h1>
+    <p data-cat-desc>Peças certificadas, com acabamento superior e atendimento técnico. Filtre por ambiente, acabamento ou temperatura de cor.</p>
+  </section>
+
+  <div class="cat-wrap">
+    <aside class="cat-side" data-side aria-label="Filtros">
+      <div class="cat-side-head"><h2>Filtrar</h2><button class="x" type="button" data-side-close aria-label="Fechar filtros">×</button></div>
+      <div class="fgroup"><h3>Tipo de luminária</h3><div class="fopts" data-f="cat"></div></div>
+      <div class="fgroup"><h3>Ambiente</h3><div class="fopts" data-f="amb"></div></div>
+      <div class="fgroup"><h3>Acabamento</h3><div class="swatches" data-f="fin"></div></div>
+      <div class="fgroup"><h3>Temperatura de cor</h3><div class="fopts" data-f="temp"></div></div>
+      <div class="fgroup"><h3>Faixa de preço</h3><div class="fopts" data-f="price"></div></div>
+      <div class="fgroup"><h3>Recursos</h3><div class="fopts">
+        <label class="fchk"><input type="checkbox" data-dim><span class="fbox"></span>Dimerizável</label>
+        <label class="fchk"><input type="checkbox" data-sale><span class="fbox"></span>Em oferta</label>
+      </div></div>
+      <button class="btn btn-dark cat-filter-btn" type="button" data-side-close>Ver resultados</button>
+    </aside>
+
+    <section aria-label="Resultados">
+      <div class="cat-tools">
+        <p class="cat-count" data-count aria-live="polite"></p>
+        <button class="btn btn-dark cat-filter-btn" type="button" data-side-open>Filtrar</button>
+        <label class="sr-only" for="sort">Ordenar por</label>
+        <select id="sort" data-sort>
+          <option value="rel">Mais relevantes</option>
+          <option value="sold">Mais vendidos</option>
+          <option value="asc">Menor preço</option>
+          <option value="desc">Maior preço</option>
+          <option value="rate">Melhor avaliados</option>
+        </select>
+      </div>
+      <div class="active-chips" data-chips></div>
+      <ul class="pgrid" data-grid></ul>
+      <div class="cat-empty" data-empty hidden>
+        <p>Nenhuma peça com esses filtros. Temos linhas completas fora da loja online: um consultor encontra a peça certa para você.</p>
+        <button class="btn btn-dark" type="button" data-open-form>Pedir ajuda a um consultor</button>
+      </div>
+    </section>
+  </div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/catalog.js"></script>
+</body>
+</html>

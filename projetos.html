@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos | LED Brasília</title>
+<meta name="description" content="Projetos luminotécnicos da LED Brasília em escritórios, bares, recepções e residências do Distrito Federal. Veja a cena e compre as peças usadas.">
+<meta name="theme-color" content="#15121A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="projetos">
+<div data-header></div>
+<main>
+  <section class="page-head">
+    <ol class="crumbs"><li><a href="index.html">Início</a></li><li>Projetos</li></ol>
+    <h1>Mais de 6.000 projetos acesos</h1>
+    <p>Escritórios, bares, recepções e casas do Distrito Federal. Ligue uma cena, toque nos pontos de luz e leve as mesmas peças.</p>
+  </section>
+
+  <section class="scenes" aria-label="Painel de cenas">
+    <div class="sc" data-scenes></div>
+  </section>
+
+  <section class="proj-sec" aria-labelledby="wallTitle">
+    <h2 id="wallTitle">Galeria de projetos</h2>
+    <div class="proj-filter" role="group" aria-label="Filtrar projetos">
+      <button type="button" class="pchip is-on" data-k="">Todos</button>
+      <button type="button" class="pchip" data-k="Corporativo">Corporativos</button>
+      <button type="button" class="pchip" data-k="Comercial">Comerciais</button>
+      <button type="button" class="pchip" data-k="Residencial">Residenciais</button>
+    </div>
+    <ul class="proj-wall" data-wall></ul>
+  </section>
+
+  <section class="voices" aria-labelledby="vTitle">
+    <div class="voices-head"><h2 id="vTitle">Clientes mostram o resultado</h2></div>
+    <ul class="reels" data-reels></ul>
+    <p class="voices-note">Depoimentos e vídeos ilustrativos para esta proposta.</p>
+  </section>
+
+  <section class="match" aria-labelledby="mTitle">
+    <div class="match-inner">
+      <h2 id="mTitle">Quer um projeto assim?</h2>
+      <p>Conte como o espaço é usado e um consultor monta a proposta de luz com as peças e o orçamento.</p>
+      <button class="btn btn-light" type="button" data-open-form>Pedir meu projeto</button>
+    </div>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/scenes.js"></script>
+<script>
+(() => {
+  const { $, $$ } = LED;
+  const wall = $("[data-wall]");
+  function draw(k) {
+    wall.innerHTML = LED.PROJECTS.filter(p => !k || p.kind === k).map(p =>
+      `<li><button type="button" data-img="${LED.projImg(p.img)}" data-cap="${p.name}, projeto ${p.kind.toLowerCase()}"><img loading="lazy" src="${LED.projImg(p.img)}" alt="${p.name}"><span><b>${p.name}</b>${p.kind}</span></button></li>`).join("");
+  }
+  draw("");
+  $(".proj-filter").addEventListener("click", e => {
+    const b = e.target.closest(".pchip"); if (!b) return;
+    $$(".pchip").forEach(c => c.classList.toggle("is-on", c === b)); draw(b.dataset.k);
+  });
+  wall.addEventListener("click", e => { const b = e.target.closest("[data-img]"); if (b) LED.lightbox({ img: b.dataset.img, cap: b.dataset.cap }); });
+
+  $("[data-reels]").innerHTML = LED.REELS.map((r, i) => {
+    const p = LED.byId(r.p);
+    return `<li class="reel"><button type="button" class="reel-media" data-reel="${i}" aria-label="Assistir ao vídeo de ${r.who}"><video data-auto muted loop playsinline preload="none" poster="assets/videos/${r.v}.jpg" src="assets/videos/${r.v}.mp4"></video><span class="reel-play" aria-hidden="true"></span></button>
+      <blockquote><p>“${r.q}”</p><footer><b>${r.who}</b>${r.role}</footer></blockquote>
+      <a class="reel-prod" href="${LED.url(p)}"><img src="${LED.pImg(p.id)}" alt=""><span>${p.n}</span></a></li>`;
+  }).join("");
+  $("[data-reels]").addEventListener("click", e => {
+    const b = e.target.closest("[data-reel]"); if (!b) return;
+    const r = LED.REELS[b.dataset.reel];
+    LED.lightbox({ video: `assets/videos/${r.v}.mp4`, cap: `<p>“${r.q}”</p><b>${r.who}</b>, ${r.role}` });
+  });
+  LED.autoVideos($("[data-reels]"));
+})();
+</script>
+</body>
+</html>
