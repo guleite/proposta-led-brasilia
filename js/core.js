@@ -61,7 +61,7 @@
     ["index.html#metodo", "Atendimento", "x"],
     ["index.html#loja", "Loja física", "y"],
   ];
-  const brand = `<a href="index.html" class="brand" aria-label="LED Brasília, página inicial"><span class="brand-led">LED</span><span class="brand-city">BRASÍLIA</span><span class="brand-spectrum" aria-hidden="true"></span></a>`;
+  const brand = `<a href="index.html" class="brand" aria-label="LED Brasília, página inicial"><img class="brand-logo" src="assets/logo-led-brasilia-claro.png" alt="LED Brasília" width="674" height="183"></a>`;
   const headerHTML = `
   <header class="top${page !== "home" ? " is-solid is-fixed-solid" : ""}" id="top">
     <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu><span></span><span></span></button>

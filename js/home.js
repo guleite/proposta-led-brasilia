@@ -110,15 +110,25 @@
     <div class="rl-tabs" role="tablist" aria-label="Linhas de luminárias">
       ${LED.CATS.map(c => `<button type="button" role="tab" class="rl-tab" data-k="${c.k}" aria-selected="false"><span class="rl-dot" aria-hidden="true"></span>${c.label}</button>`).join("")}
     </div>
+    <div class="rl-dots" aria-hidden="true">${LED.CATS.map(() => "<span></span>").join("")}</div>
     <div class="rl-stage">${svg}<span class="rl-label" data-rl-label hidden></span></div>
     <div class="rl-card" data-rl-card aria-live="polite"></div>`;
   const rlStage = $(".rl-stage", room), card = $("[data-rl-card]", room), label = $("[data-rl-label]", room);
   const fxs = $$(".fx", room), tabs = $$(".rl-tab", room);
-  let picked = false;
-  function pick(k, user) {
+  const tabBar = $(".rl-tabs", room), dots = $$(".rl-dots span", room);
+  let picked = false, current = null;
+  // no celular as abas viram carrossel: a aba no centro acende a sua luz
+  const isCarousel = () => getComputedStyle(tabBar).overflowX === "auto";
+  const centerTab = (t, smooth = true) => {
+    if (!isCarousel()) return;
+    tabBar.scrollTo({ left: t.offsetLeft - (tabBar.clientWidth - t.offsetWidth) / 2, behavior: smooth && !LED.reduce ? "smooth" : "auto" });
+  };
+  function pick(k, user, fromSwipe) {
     if (user) picked = true;
     fxs.forEach(f => f.classList.toggle("is-on", f.dataset.cat === k));
-    tabs.forEach(t => t.setAttribute("aria-selected", t.dataset.k === k));
+    tabs.forEach((t, i) => { t.setAttribute("aria-selected", t.dataset.k === k); dots[i].classList.toggle("is-on", t.dataset.k === k); });
+    if (!fromSwipe && user) centerTab(tabs.find(t => t.dataset.k === k));
+    if (k === current) return; current = k;
     const c = LED.CATS.find(x => x.k === k), r = RULE[k];
     const ps = LED.PRODUCTS.filter(p => p.cat === k).sort((a, b) => b.sold - a.sold);
     label.hidden = false; label.textContent = r.lab;
@@ -141,6 +151,17 @@
     });
   });
   fxs.forEach(f => f.addEventListener("click", () => pick(f.dataset.cat, true)));
+  let swipeRaf = 0;
+  tabBar.addEventListener("scroll", () => {
+    if (!isCarousel()) return;
+    cancelAnimationFrame(swipeRaf);
+    swipeRaf = requestAnimationFrame(() => {
+      const mid = tabBar.scrollLeft + tabBar.clientWidth / 2;
+      let best = tabs[0], dist = Infinity;
+      tabs.forEach(t => { const d = Math.abs(t.offsetLeft + t.offsetWidth / 2 - mid); if (d < dist) { dist = d; best = t; } });
+      if (best.getAttribute("aria-selected") !== "true" || !$(".fx.is-on", room)) pick(best.dataset.k, true, true);
+    });
+  }, { passive: true });
   // ao entrar na tela, o ambiente acende ponto a ponto e depois foca a primeira linha
   pick("pendente"); fxs.forEach(f => f.classList.remove("is-on"));
   const order = ["embutido", "trilho", "arandela", "pendente", "lustre"];

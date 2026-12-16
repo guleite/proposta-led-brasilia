@@ -64,9 +64,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* ---------- marca ---------- */
 .brand{display:inline-grid;grid-template-columns:auto;justify-items:start;text-decoration:none;line-height:1}
-.brand-led{font-family:var(--f-display);font-weight:600;font-size:30px;letter-spacing:.06em;color:#fff}
-.brand-city{font-family:var(--f-display);font-weight:400;font-size:11px;letter-spacing:.42em;color:#bdb9c3;margin-top:4px}
-.brand-spectrum{display:block;width:100%;height:2px;margin-top:5px;background:var(--spectrum);transform-origin:left}
+.brand-logo{display:block;height:52px;width:auto}
+.foot-brand .brand-logo{height:64px}
 
 /* ---------- topo ---------- */
 .top{
@@ -120,7 +119,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* sequência de abertura: a luz liga */
 .is-ready .hero-spectrum{animation:draw 1.6s .3s var(--ease) forwards}
-.is-ready .brand-spectrum{animation:draw 1.2s .1s var(--ease) both}
 @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .hero-title .ln > *{display:block}
 .hero-title .ln{animation:rise 1s var(--ease) both}
@@ -395,9 +393,8 @@ body.is-locked{overflow:hidden}
 
   .top{padding:10px 18px;gap:10px;justify-content:center}
   .top-cta{display:none}
-  .brand-led{font-size:30px;letter-spacing:.12em}
+  .brand-logo{height:46px}
   .brand{justify-items:center}
-  .brand-city{font-size:18px;letter-spacing:.14em;margin-top:2px}
 
   .hero{height:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end}
   .p1,.p3{display:none}
